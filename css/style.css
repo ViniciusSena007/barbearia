@@ -1,0 +1,166 @@
+.body {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navitems {
+    margin-right: 36px;
+}
+
+.logo {
+    display: flex;
+    height: 100px;
+    width: 100px;
+    gap: 10px;
+}
+
+/* .hero{
+    background-image: url("../img/banner.jpg");
+    background-size: 1920px 1080px;
+    background-position: center;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.5);} */
+.hero {
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+
+.size {
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: #d4af37;
+    font-size: 43px;
+    margin-bottom: 34px;
+}
+
+.button {
+    background-color: #d4af37;
+    color: #000000;
+    border-radius: 15px;
+    padding: 22px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #b6b6b6;
+    padding: 55px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card {
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    border-color: #d4af37;
+}
+
+.bi-scissors {
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.bi-calendar-check {
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.bi-star-fill,
+.bi-people-fill,
+.bi-calendar-check {
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.divider {
+    background-color: #2a2a2a;
+    margin: 20px auto;
+    padding: 100px 0;
+    font-size: 18px;
+}
+
+.sobre {
+    background-color: #111;
+    color: white;
+    padding: 100px 180px;
+}
+
+.sobre h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.linha {
+    width: 120px;
+    height: 4px;
+    background-color: #d4af37;
+    margin: 20px 0;
+}
+
+.sobre p {
+    font-size: 20px;
+    color: #cfcfcf;
+    line-height: 1.8;
+}
+
+.imagem-barbearia {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.box {
+    background-color: #2a2a2a;
+    width: 740px;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 50px auto;
+    border: 1px solid transparent;
+    border-color: #d7b33a;
+}
+
+.box h2 {
+    margin-left: 40px;
+    font-weight: bold;
+    font-size: 30px;
+    color: #cfcfcf;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.box button {
+    background-color: #d4af37;
+    color: #000000;
+    border-radius: 15px;
+    padding: 22px 20px;
+    font-size: 18px;
+}
+
+footer {
+    border-top: 1px solid transparent;
+    border-top-color: #d7b33a;
+    background-color: #111;
+    color: #cfcfcf;
+    text-align: center;
+    padding: 65px;
+    margin-top: 90px;
+}
